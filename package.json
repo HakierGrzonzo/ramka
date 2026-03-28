@@ -12,9 +12,9 @@
     "@google-cloud/local-auth": "^2.1.0",
     "@mui/icons-material": "^5.10.16",
     "@mui/material": "^5.10.16",
-    "@remix-run/node": "^1.8.0",
+    "@remix-run/node": "^2.17.4",
     "@remix-run/react": "^1.8.0",
-    "@remix-run/serve": "^1.8.0",
+    "@remix-run/serve": "^2.17.4",
     "@types/cookie-parser": "^1.4.3",
     "cookie-parser": "^1.4.6",
     "date-fns": "^2.29.3",
@@ -24,7 +24,7 @@
     "react-dom": "^18.2.0"
   },
   "devDependencies": {
-    "@remix-run/dev": "^1.8.0",
+    "@remix-run/dev": "^2.17.4",
     "@remix-run/eslint-config": "^1.8.0",
     "@types/react": "^18.0.25",
     "@types/react-dom": "^18.0.8",
